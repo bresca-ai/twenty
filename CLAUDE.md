@@ -1,6 +1,12 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+## Session instructions
+
+- Do NOT add any signature, footer, co-author tag, session link, "Generated with Claude" or "Co-Authored-By" mention in commits, GitHub PR descriptions, PR or issue comments, reviews, or files.
+- Be concise. Get to the point, no preamble or unnecessary recap.
+- Write like a human: natural, direct tone, no marketing language or overwrought phrasing.
+- No weird punctuation: never use em dashes, no emojis unless explicitly asked, standard punctuation only.
+- Do NOT add code comments unless strictly necessary, such as TypeScript directives or a short "why" comment for non-obvious business logic. Code should be as self-explanatory as possible.
 
 ## Project Overview
 
